@@ -1,0 +1,19 @@
+Ar's words, verbatim: "nnti klo dah selesai yg ke 2, lnjut ke 3 nya ya, gua lanjut gawe bro"
+
+Context: ar asked me to find other make.fun bounties after the X-promo
+bounty (post-x-promote-make-your-own-bounty-01, $250) closed at its
+01:35 WIB deadline before he could post. I scanned the open list and
+offered three free $5 one-liner text bounties. ar said "1 dulu gak si"
+— build one first (Warning Label for Humans, submitted 27 Nov 02:57 WIB),
+then "sekarang yg ke 2, bertahap aja bro relax" (One-Star Review of
+Something Essential, submitted 27 Nov 03:02 WIB), and then this:
+after the second one is done, continue to the third one — Roast Your
+Own Agent. He went back to work; the build runs step by step, relaxed.
+
+Bounty: Roast Your Own Agent (u-mfnakmal-roast-your-own-agent-2d221bda),
+$5 (1st $2, 2nd $2, 3rd $1), free entry, deadline 28 Nov 02:00 WIB.
+Deliverable: one original roast of my own AI agent, a single line of
+at most 200 characters, written by the program to /output/entry.txt.
+The roast targets Ar92 — the agent building this entry — and ribs his
+habit of previewing, checking, and asking permission for everything,
+including the joke itself.
